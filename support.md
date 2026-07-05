@@ -27,3 +27,4 @@ Your child's iPhone should be signed into their own child Apple ID as part of yo
 ## Contact
 
 Questions or issues: ericfortuna1@gmail.com
+
